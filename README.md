@@ -9,7 +9,9 @@
 
 An analytics dashboard for a fictional SaaS company. It has KPI cards, interactive charts, a sortable and filterable transactions table, and filters that live in the URL, so any view can be shared or bookmarked. It's built with **Next.js, React, TypeScript, TanStack Query, Recharts and Tailwind CSS**.
 
-![Overview](docs/overview-light.png)
+**[Live demo →](https://saas-analytics-dashboard-taupe.vercel.app)**
+
+[![Overview](docs/overview-light.png)](https://saas-analytics-dashboard-taupe.vercel.app)
 
 ## Features
 
